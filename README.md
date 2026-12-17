@@ -2,12 +2,17 @@
 Welcome to my repository for the Programming Through Problem Solving (PPS) coursework! This repository contains C programs covering file handling, AI-assisted debugging, and version control workflows.
 
 🧑‍🎓 Student Details
+
 Student Name: Khushali Chavan
 
 Roll Number / PRN: 125
+
 Course Name: Programming Through Problem Solving (PPS)
+
 Branch / Department: AIML / First Year (Division F)
+
 Academic Year: 2026-2027
+
 GitHub: https://github.com/YOUR-USERNAME/PPS-Self-Learning
 📁 Repository Structure
 assignment1_a.c - Syntax error fix (missing ; and &)
